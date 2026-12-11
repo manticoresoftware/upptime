@@ -1,7 +1,7 @@
 url: https://github.manticoresearch.com
-status: up
-code: 200
-responseTime: 526
-lastUpdated: 2026-12-11T11:55:49.738Z
+status: down
+code: 504
+responseTime: 52074
+lastUpdated: 2026-12-11T12:05:08.818Z
 startTime: 2026-08-11T11:06:35.291Z
 generator: Upptime <https://github.com/upptime/upptime>
