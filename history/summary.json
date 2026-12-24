@@ -22,11 +22,11 @@
     "url": "https://manual.manticoresearch.com/",
     "icon": "https://icons.duckduckgo.com/ip3/manual.manticoresearch.com.ico",
     "slug": "manual",
-    "status": "up",
+    "status": "down",
     "uptime": "90.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.65%",
-    "uptimeMonth": "99.92%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.60%",
+    "uptimeMonth": "99.91%",
     "uptimeYear": "90.57%",
     "time": 1079,
     "timeDay": 1034,
@@ -57,7 +57,8 @@
       "2026-10-24": 1440,
       "2026-10-23": 1440,
       "2026-10-22": 525,
-      "2026-12-21": 36
+      "2026-12-21": 36,
+      "2026-12-24": 5
     }
   },
   {
@@ -65,11 +66,11 @@
     "url": "https://manual.manticoresearch.com/dev/",
     "icon": "https://icons.duckduckgo.com/ip3/manual.manticoresearch.com.ico",
     "slug": "manual-dev",
-    "status": "up",
+    "status": "down",
     "uptime": "93.30%",
-    "uptimeDay": "99.25%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "98.91%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "93.30%",
     "time": 1018,
     "timeDay": 863,
@@ -97,7 +98,7 @@
       "2026-09-24": 81,
       "2026-10-09": 57,
       "2026-10-19": 84,
-      "2026-12-24": 11
+      "2026-12-24": 16
     }
   },
   {
@@ -353,11 +354,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-demo",
     "status": "down",
-    "uptime": "98.80%",
-    "uptimeDay": "97.02%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "98.80%",
+    "uptime": "98.78%",
+    "uptimeDay": "94.58%",
+    "uptimeWeek": "99.23%",
+    "uptimeMonth": "99.78%",
+    "uptimeYear": "98.78%",
     "time": 1285,
     "timeDay": 671,
     "timeWeek": 5090,
@@ -381,7 +382,7 @@
       "2026-10-09": 96,
       "2026-10-19": 83,
       "2026-12-05": 19,
-      "2026-12-24": 43
+      "2026-12-24": 78
     }
   },
   {
@@ -411,11 +412,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-search",
     "status": "down",
-    "uptime": "98.71%",
-    "uptimeDay": "97.10%",
-    "uptimeWeek": "99.59%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "98.71%",
+    "uptime": "98.69%",
+    "uptimeDay": "94.66%",
+    "uptimeWeek": "99.24%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "98.69%",
     "time": 1746,
     "timeDay": 14128,
     "timeWeek": 8730,
@@ -438,7 +439,7 @@
       "2026-10-01": 164,
       "2026-10-09": 87,
       "2026-10-19": 83,
-      "2026-12-24": 42
+      "2026-12-24": 77
     }
   },
   {
@@ -447,11 +448,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-autocomplete",
     "status": "down",
-    "uptime": "98.99%",
-    "uptimeDay": "97.19%",
-    "uptimeWeek": "99.60%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "98.99%",
+    "uptime": "98.97%",
+    "uptimeDay": "94.75%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "98.97%",
     "time": 1012,
     "timeDay": 434,
     "timeWeek": 3213,
@@ -467,7 +468,7 @@
       "2026-09-30": 33,
       "2026-10-01": 155,
       "2026-10-09": 78,
-      "2026-12-24": 40
+      "2026-12-24": 76
     }
   },
   {
