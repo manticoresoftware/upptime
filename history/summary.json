@@ -415,9 +415,9 @@
     "slug": "catalog-search",
     "status": "up",
     "uptime": "98.68%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "98.85%",
-    "uptimeMonth": "99.73%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.89%",
+    "uptimeMonth": "99.75%",
     "uptimeYear": "98.68%",
     "time": 1857,
     "timeDay": 3149,
@@ -441,8 +441,7 @@
       "2026-10-01": 164,
       "2026-10-09": 87,
       "2026-10-19": 83,
-      "2026-12-24": 112,
-      "2026-12-25": 5
+      "2026-12-24": 112
     }
   },
   {
@@ -450,9 +449,9 @@
     "url": "https://catalog.manticoresearch.com/api/autocomplete?term=Tigris&limit=5",
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-autocomplete",
-    "status": "up",
+    "status": "down",
     "uptime": "98.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "98.90%",
     "uptimeMonth": "99.75%",
     "uptimeYear": "98.96%",
@@ -471,7 +470,8 @@
       "2026-09-30": 33,
       "2026-10-01": 155,
       "2026-10-09": 78,
-      "2026-12-24": 111
+      "2026-12-24": 111,
+      "2026-12-25": 0
     }
   },
   {
