@@ -413,17 +413,17 @@
     "url": "https://catalog.manticoresearch.com/?q=Tigris&limit=20&page=1",
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-search",
-    "status": "down",
+    "status": "up",
     "uptime": "98.68%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "98.88%",
-    "uptimeMonth": "99.74%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "98.85%",
+    "uptimeMonth": "99.73%",
     "uptimeYear": "98.68%",
-    "time": 1821,
-    "timeDay": 635,
-    "timeWeek": 8701,
-    "timeMonth": 3310,
-    "timeYear": 1821,
+    "time": 1857,
+    "timeDay": 3149,
+    "timeWeek": 8654,
+    "timeMonth": 3449,
+    "timeYear": 1857,
     "dailyMinutesDown": {
       "2026-08-18": 24,
       "2026-08-20": 86,
@@ -442,7 +442,7 @@
       "2026-10-09": 87,
       "2026-10-19": 83,
       "2026-12-24": 112,
-      "2026-12-25": 1
+      "2026-12-25": 5
     }
   },
   {
