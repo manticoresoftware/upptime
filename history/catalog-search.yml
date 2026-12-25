@@ -1,7 +1,7 @@
 url: https://catalog.manticoresearch.com/?q=Tigris&limit=20&page=1
-status: down
-code: 500
-responseTime: 530
-lastUpdated: 2026-12-25T15:59:34.724Z
+status: up
+code: 200
+responseTime: 8177
+lastUpdated: 2026-12-25T16:04:12.294Z
 startTime: 2026-08-17T15:10:44.158Z
 generator: Upptime <https://github.com/upptime/upptime>
