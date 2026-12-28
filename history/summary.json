@@ -22,11 +22,11 @@
     "url": "https://manual.manticoresearch.com/",
     "icon": "https://icons.duckduckgo.com/ip3/manual.manticoresearch.com.ico",
     "slug": "manual",
-    "status": "up",
+    "status": "down",
     "uptime": "90.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.92%",
+    "uptimeDay": "99.58%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "90.85%",
     "time": 1076,
     "timeDay": 1313,
@@ -57,7 +57,8 @@
       "2026-10-24": 1440,
       "2026-10-23": 1440,
       "2026-10-22": 525,
-      "2026-12-21": 36
+      "2026-12-21": 36,
+      "2026-12-28": 6
     }
   },
   {
@@ -356,9 +357,9 @@
     "slug": "catalog-demo",
     "status": "down",
     "uptime": "98.78%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "98.53%",
-    "uptimeMonth": "99.62%",
+    "uptimeDay": "99.24%",
+    "uptimeWeek": "98.46%",
+    "uptimeMonth": "99.60%",
     "uptimeYear": "98.78%",
     "time": 1430,
     "timeDay": 1062,
@@ -385,7 +386,7 @@
       "2026-12-05": 19,
       "2026-12-24": 114,
       "2026-12-25": 30,
-      "2026-12-28": 4
+      "2026-12-28": 11
     }
   },
   {
@@ -416,9 +417,9 @@
     "slug": "catalog-search",
     "status": "down",
     "uptime": "98.71%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "98.89%",
-    "uptimeMonth": "99.74%",
+    "uptimeDay": "99.47%",
+    "uptimeWeek": "98.82%",
+    "uptimeMonth": "99.73%",
     "uptimeYear": "98.71%",
     "time": 1840,
     "timeDay": 1061,
@@ -443,7 +444,7 @@
       "2026-10-09": 87,
       "2026-10-19": 83,
       "2026-12-24": 112,
-      "2026-12-28": 1
+      "2026-12-28": 8
     }
   },
   {
@@ -453,9 +454,9 @@
     "slug": "catalog-autocomplete",
     "status": "down",
     "uptime": "98.91%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "97.49%",
-    "uptimeMonth": "99.42%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "97.42%",
+    "uptimeMonth": "99.41%",
     "uptimeYear": "98.91%",
     "time": 1441,
     "timeDay": 544,
@@ -474,7 +475,7 @@
       "2026-10-09": 78,
       "2026-12-24": 111,
       "2026-12-25": 142,
-      "2026-12-28": 0
+      "2026-12-28": 7
     }
   },
   {
