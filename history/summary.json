@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/manual.manticoresearch.com.ico",
     "slug": "manual",
     "status": "up",
-    "uptime": "90.85%",
+    "uptime": "90.86%",
     "uptimeDay": "98.89%",
     "uptimeWeek": "99.84%",
     "uptimeMonth": "99.88%",
-    "uptimeYear": "90.85%",
+    "uptimeYear": "90.86%",
     "time": 1077,
     "timeDay": 1117,
     "timeWeek": 1064,
@@ -204,11 +204,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/forum.manticoresearch.com.ico",
     "slug": "community-forum",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "96.07%",
-    "uptimeWeek": "99.14%",
-    "uptimeMonth": "99.80%",
-    "uptimeYear": "99.58%",
+    "uptime": "99.59%",
+    "uptimeDay": "96.81%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.59%",
     "time": 1068,
     "timeDay": 788,
     "timeWeek": 785,
@@ -225,7 +225,7 @@
       "2026-10-09": 57,
       "2026-10-19": 83,
       "2026-12-25": 30,
-      "2026-12-28": 57
+      "2026-12-28": 46
     }
   },
   {
@@ -359,9 +359,9 @@
     "slug": "catalog-demo",
     "status": "down",
     "uptime": "98.62%",
-    "uptimeDay": "77.25%",
-    "uptimeWeek": "95.32%",
-    "uptimeMonth": "98.88%",
+    "uptimeDay": "76.31%",
+    "uptimeWeek": "95.18%",
+    "uptimeMonth": "98.85%",
     "uptimeYear": "98.62%",
     "time": 1430,
     "timeDay": 1062,
@@ -388,7 +388,7 @@
       "2026-12-05": 19,
       "2026-12-24": 114,
       "2026-12-25": 30,
-      "2026-12-28": 328
+      "2026-12-28": 341
     }
   },
   {
@@ -419,9 +419,9 @@
     "slug": "catalog-search",
     "status": "down",
     "uptime": "98.54%",
-    "uptimeDay": "77.48%",
-    "uptimeWeek": "95.67%",
-    "uptimeMonth": "99.00%",
+    "uptimeDay": "76.54%",
+    "uptimeWeek": "95.54%",
+    "uptimeMonth": "98.97%",
     "uptimeYear": "98.54%",
     "time": 1840,
     "timeDay": 1061,
@@ -446,7 +446,7 @@
       "2026-10-09": 87,
       "2026-10-19": 83,
       "2026-12-24": 112,
-      "2026-12-28": 324
+      "2026-12-28": 338
     }
   },
   {
@@ -454,17 +454,17 @@
     "url": "https://catalog.manticoresearch.com/api/autocomplete?term=Tigris&limit=5",
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-autocomplete",
-    "status": "down",
-    "uptime": "98.75%",
-    "uptimeDay": "77.49%",
-    "uptimeWeek": "94.28%",
-    "uptimeMonth": "98.68%",
-    "uptimeYear": "98.75%",
-    "time": 1441,
-    "timeDay": 544,
-    "timeWeek": 7542,
-    "timeMonth": 3803,
-    "timeYear": 1441,
+    "status": "up",
+    "uptime": "98.74%",
+    "uptimeDay": "76.58%",
+    "uptimeWeek": "94.15%",
+    "uptimeMonth": "98.65%",
+    "uptimeYear": "98.74%",
+    "time": 1711,
+    "timeDay": 22160,
+    "timeWeek": 10836,
+    "timeMonth": 4914,
+    "timeYear": 1711,
     "dailyMinutesDown": {
       "2026-08-20": 80,
       "2026-08-21": 22,
@@ -477,7 +477,7 @@
       "2026-10-09": 78,
       "2026-12-24": 111,
       "2026-12-25": 142,
-      "2026-12-28": 324
+      "2026-12-28": 337
     }
   },
   {
