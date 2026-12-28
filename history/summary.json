@@ -22,11 +22,11 @@
     "url": "https://manual.manticoresearch.com/",
     "icon": "https://icons.duckduckgo.com/ip3/manual.manticoresearch.com.ico",
     "slug": "manual",
-    "status": "up",
+    "status": "down",
     "uptime": "90.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.92%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.91%",
     "uptimeYear": "90.85%",
     "time": 1077,
     "timeDay": 1254,
@@ -57,7 +57,8 @@
       "2026-10-24": 1440,
       "2026-10-23": 1440,
       "2026-10-22": 525,
-      "2026-12-21": 36
+      "2026-12-21": 36,
+      "2026-12-28": 2
     }
   },
   {
@@ -202,17 +203,17 @@
     "url": "https://forum.manticoresearch.com",
     "icon": "https://icons.duckduckgo.com/ip3/forum.manticoresearch.com.ico",
     "slug": "community-forum",
-    "status": "down",
-    "uptime": "99.61%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.61%",
-    "time": 1081,
-    "timeDay": 771,
-    "timeWeek": 779,
-    "timeMonth": 849,
-    "timeYear": 1081,
+    "status": "up",
+    "uptime": "99.60%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "99.55%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.60%",
+    "time": 1079,
+    "timeDay": 761,
+    "timeWeek": 775,
+    "timeMonth": 845,
+    "timeYear": 1079,
     "dailyMinutesDown": {
       "2026-08-13": 53,
       "2026-08-18": 24,
@@ -224,7 +225,7 @@
       "2026-10-09": 57,
       "2026-10-19": 83,
       "2026-12-25": 30,
-      "2026-12-28": 2
+      "2026-12-28": 15
     }
   },
   {
@@ -357,11 +358,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-demo",
     "status": "down",
-    "uptime": "98.76%",
-    "uptimeDay": "95.81%",
-    "uptimeWeek": "97.97%",
-    "uptimeMonth": "99.49%",
-    "uptimeYear": "98.76%",
+    "uptime": "98.75%",
+    "uptimeDay": "94.78%",
+    "uptimeWeek": "97.82%",
+    "uptimeMonth": "99.45%",
+    "uptimeYear": "98.75%",
     "time": 1430,
     "timeDay": 1062,
     "timeWeek": 3400,
@@ -387,7 +388,7 @@
       "2026-12-05": 19,
       "2026-12-24": 114,
       "2026-12-25": 30,
-      "2026-12-28": 60
+      "2026-12-28": 75
     }
   },
   {
@@ -417,11 +418,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalog.manticoresearch.com.ico",
     "slug": "catalog-search",
     "status": "down",
-    "uptime": "98.68%",
-    "uptimeDay": "96.04%",
-    "uptimeWeek": "98.33%",
-    "uptimeMonth": "99.61%",
-    "uptimeYear": "98.68%",
+    "uptime": "98.67%",
+    "uptimeDay": "95.01%",
+    "uptimeWeek": "98.18%",
+    "uptimeMonth": "99.58%",
+    "uptimeYear": "98.67%",
     "time": 1840,
     "timeDay": 1061,
     "timeWeek": 5376,
@@ -445,7 +446,7 @@
       "2026-10-09": 87,
       "2026-10-19": 83,
       "2026-12-24": 112,
-      "2026-12-28": 57
+      "2026-12-28": 72
     }
   },
   {
@@ -455,9 +456,9 @@
     "slug": "catalog-autocomplete",
     "status": "down",
     "uptime": "98.88%",
-    "uptimeDay": "96.05%",
-    "uptimeWeek": "96.93%",
-    "uptimeMonth": "99.29%",
+    "uptimeDay": "95.03%",
+    "uptimeWeek": "96.78%",
+    "uptimeMonth": "99.26%",
     "uptimeYear": "98.88%",
     "time": 1441,
     "timeDay": 544,
@@ -476,7 +477,7 @@
       "2026-10-09": 78,
       "2026-12-24": 111,
       "2026-12-25": 142,
-      "2026-12-28": 57
+      "2026-12-28": 72
     }
   },
   {
